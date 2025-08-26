@@ -1,7 +1,7 @@
 name: "garden"
 
 trainer:
-  output_path: "/home/linzhuo/clz/log/garden"
+  output_path: "/home/kevindb/code/pointrix/outputs"
   max_steps: 30000
   val_interval: 5000
   training: True
@@ -83,9 +83,9 @@ trainer:
     batch_size: 1
     num_workers: 0
     dataset:
-      data_path: "/home/linzhuo/gj/data/garden"
+      data_path: "/home/kevindb/code/pointrix/datasets/"
       cached_observed_data: True
-      scale: 0.25
+      scale: 1
       white_bg: False
 
   writer:
@@ -102,3 +102,6 @@ trainer:
       type: MetricExporter
     exporter_3:
       type: VideoExporter
+
+
+# python launch.py --config ./configs/colmap.yaml
